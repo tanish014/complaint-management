@@ -1,0 +1,236 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0f0f1a;
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #e0e0e0;
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #1a1a2e;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    border: 1px solid #2a2a4a;
+}
+
+/* Header */
+h1 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+/* Navigation */
+nav {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #2a2a4a;
+}
+
+nav a {
+    display: inline-block;
+    margin: 8px 8px;
+    padding: 10px 24px;
+    color: white;
+    background: linear-gradient(135deg, #6c5ce7, #a855f7);
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+nav a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(108, 92, 231, 0.5);
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #c0c0d0;
+    font-size: 14px;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #2a2a4a;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    transition: border-color 0.3s;
+    background: #16162b;
+    color: #e0e0e0;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #6c5ce7;
+    background: #1e1e38;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(135deg, #6c5ce7, #a855f7);
+    color: white;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(108, 92, 231, 0.5);
+}
+
+/* Message */
+.message {
+    padding: 14px 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.success {
+    background-color: #1a3a2a;
+    color: #4ade80;
+    border: 1px solid #2a5a3a;
+}
+
+.error {
+    background-color: #3a1a1a;
+    color: #f87171;
+    border: 1px solid #5a2a2a;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+th,
+td {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 13px;
+}
+
+th {
+    background: linear-gradient(135deg, #6c5ce7, #a855f7);
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+td {
+    border-bottom: 1px solid #2a2a4a;
+    color: #c0c0d0;
+    background: #16162b;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover td {
+    background-color: #1e1e38;
+}
+
+/* Status Colors */
+.pending {
+    color: #fbbf24;
+    font-weight: 600;
+}
+
+.resolved {
+    color: #4ade80;
+    font-weight: 600;
+}
+
+.rejected {
+    color: #f87171;
+    font-weight: 600;
+}
+
+/* Status Select in Table */
+td select {
+    width: auto;
+    padding: 6px 10px;
+    font-size: 12px;
+    border-radius: 8px;
+    border: 2px solid #2a2a4a;
+    background: #1a1a2e;
+    color: #e0e0e0;
+}
+
+/* Action Buttons */
+.update-btn {
+    background: linear-gradient(135deg, #059669, #34d399);
+    padding: 7px 14px;
+    font-size: 12px;
+    border-radius: 20px;
+    margin-right: 5px;
+}
+
+.update-btn:hover {
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.5);
+}
+
+.delete-btn {
+    background: linear-gradient(135deg, #dc2626, #ef4444);
+    padding: 7px 14px;
+    font-size: 12px;
+    border-radius: 20px;
+}
+
+.delete-btn:hover {
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.5);
+}
